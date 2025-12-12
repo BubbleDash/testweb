@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>创意作品集 | Creative Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-brand">
+                <h1 class="logo">CREATIVE<span class="logo-accent">PORTFOLIO</span></h1>
+            </div>
+            <ul class="navbar-nav">
+                <li class="nav-item"><a href="#home" class="nav-link">首页</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">关于</a></li>
+                <li class="nav-item"><a href="#works" class="nav-link">作品</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">联系</a></li>
+            </ul>
+            <div class="navbar-toggle" id="navbarToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页英雄区域 -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h2 class="hero-subtitle">创意无界</h2>
+                    <h1 class="hero-title">将<span class="accent">想象力</span>转化为视觉艺术</h1>
+                    <p class="hero-description">专注于3D动画、2D动画与大气插画创作，用创意点亮品牌故事</p>
+                    <a href="#works" class="btn btn-primary">查看作品</a>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-circle"></div>
+                    <div class="visual-square"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 个人专业介绍 -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">关于<span class="accent">我</span></h2>
+                <p class="section-subtitle">创意总监 & 视觉艺术家</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-profile">
+                    <div class="profile-image">
+                        <div class="image-placeholder" style="background-image: url('mumuxiao.png'); background-size: cover; background-position: center;"></div>
+                    </div>
+                </div>
+                
+                <div class="about-details">
+                    <div class="professional-info">
+                        <h3 class="info-title">职业身份</h3>
+                        <p>资深视觉艺术家 | 动画总监 | 创意设计师</p>
+                    </div>
+                    
+                    <div class="professional-info">
+                        <h3 class="info-title">专业领域</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">3D动画</span>
+                            <span class="skill-tag">2D动画</span>
+                            <span class="skill-tag">大气插画</span>
+                            <span class="skill-tag">视觉设计</span>
+                            <span class="skill-tag">品牌视觉</span>
+                        </div>
+                    </div>
+                    
+                    <div class="professional-info">
+                        <h3 class="info-title">核心技能</h3>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <span class="skill-name">Blender</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">After Effects</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Photoshop</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%;"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Illustrator</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="professional-info">
+                        <h3 class="info-title">个人理念</h3>
+                        <p>我坚信创意是连接品牌与受众的桥梁。每一个项目都是一次独特的叙事之旅，通过融合技术与艺术，创造出既有视觉冲击力又有情感共鸣的作品。我的目标是超越传统界限，为每个品牌打造独一无二的视觉语言。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品展示 -->
+    <section id="works" class="works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">精选<span class="accent">作品</span></h2>
+                <p class="section-subtitle">探索我的创意世界</p>
+            </div>
+            
+            <!-- 作品分类导航 -->
+            <div class="work-filter">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="3d">3D动画</button>
+                <button class="filter-btn" data-filter="2d">2D动画</button>
+                <button class="filter-btn" data-filter="illustration">大气插画</button>
+            </div>
+            
+            <!-- 作品网格 -->
+            <div class="works-grid">
+                <!-- 3D动画作品 -->
+                <div class="work-item" data-category="3d">
+                    <div class="work-card">
+                        <div class="work-image">
+                            <div class="image-placeholder 3d"></div>
+                        </div>
+                        <div class="work-info">
+                            <h3 class="work-title">未来城市</h3>
+                            <p class="work-category">3D动画短片</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="work-item" data-category="3d">
+                    <div class="work-card">
+                        <div class="work-image">
+                            <div class="image-placeholder 3d"></div>
+                        </div>
+                        <div class="work-info">
+                            <h3 class="work-title">机械之心</h3>
+                            <p class="work-category">3D角色动画</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 2D动画作品 -->
+                <div class="work-item" data-category="2d">
+                    <div class="work-card">
+                        <div class="work-image">
+                            <div class="image-placeholder 2d"></div>
+                        </div>
+                        <div class="work-info">
+                            <h3 class="work-title">梦想之旅</h3>
+                            <p class="work-category">2D动画短片</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="work-item" data-category="2d">
+                    <div class="work-card">
+                        <div class="work-image">
+                            <div class="image-placeholder 2d"></div>
+                        </div>
+                        <div class="work-info">
+                            <h3 class="work-title">品牌故事</h3>
+                            <p class="work-category">2D动画广告</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 大气插画作品 -->
+                <div class="work-item" data-category="illustration">
+                    <div class="work-card">
+                        <div class="work-image">
+                            <div class="image-placeholder illustration"></div>
+                        </div>
+                        <div class="work-info">
+                            <h3 class="work-title">自然之灵</h3>
+                            <p class="work-category">大气插画</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="work-item" data-category="illustration">
+                    <div class="work-card">
+                        <div class="work-image">
+                            <div class="image-placeholder illustration"></div>
+                        </div>
+                        <div class="work-info">
+                            <h3 class="work-title">宇宙探索</h3>
+                            <p class="work-category">科幻插画</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系部分 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">联系<span class="accent">我</span></h2>
+                <p class="section-subtitle">开启您的创意项目</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 class="contact-title">准备好开始您的项目了吗？</h3>
+                    <p class="contact-description">无论是品牌动画、产品可视化还是创意插画，我都能为您提供专业的解决方案。</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span class="contact-text">hello@creativeportfolio.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span class="contact-text">+86 138 0013 8000</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <span class="contact-text">上海市创意产业园</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Behance</a>
+                        <a href="#" class="social-link">Dribbble</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="您的姓名" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="您的邮箱" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="项目名称">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="项目描述" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">发送消息</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">CREATIVE<span class="accent">PORTFOLIO</span></h3>
+                    <p class="footer-description">将想象力转化为视觉艺术</p>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#home" class="footer-link">首页</a>
+                    <a href="#about" class="footer-link">关于</a>
+                    <a href="#works" class="footer-link">作品</a>
+                    <a href="#contact" class="footer-link">联系</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Creative Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
